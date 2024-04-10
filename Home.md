@@ -4,5 +4,5 @@ Welcome to the pygafi wiki!
 > The Wiki is still in WIP
 
 Currently available pages:
+* [Using Pygafi](https://github.com/LariVille/pygafi/wiki/Using-Pygafi-(with-GUI))
 * [Using Pygafi (no GUI)](https://github.com/LariVille/pygafi/wiki/Using-Pygafi-(no-GUI))
-* [Using Pygafi (with GUI)](https://github.com/LariVille/pygafi/wiki/Using-Pygafi-(with-GUI))
