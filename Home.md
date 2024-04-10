@@ -1,5 +1,3 @@
-Welcome to the pygafi wiki!
-
 > [!IMPORTANT]
 > The Wiki is still in WIP
 
