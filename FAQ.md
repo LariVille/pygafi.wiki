@@ -37,3 +37,5 @@ _Q: When will you fix the known bugs?_
 A: I'll do it when I will have some free time and motivation.
 
 ***
+
+If you have any more questions you can go to the issues tab with the `QUESTION` tag.
