@@ -1,5 +1,7 @@
 # **Using Pygafi (no GUI)**
 
+(remaking the steps later)
+
 ## General Information
 If you are on Windows, use the `.bat` files in the Windows-Output-Generator folder.
 
