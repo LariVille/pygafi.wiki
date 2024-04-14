@@ -75,7 +75,7 @@ The path of the file will appear next to it.
 
 Click on the second `browse` button and locate `output2.txt`.
 
-Then click on `Differ`. _(If you see any errors at this step, please report it in the issues tab)_
+Then click on `Differ`. _(If you see any errors at this step, please report it in the [issues tab](https://github.com/LariVille/pygafi/issues))_
 
 It will generate a file called `differed.txt`
 
@@ -87,6 +87,6 @@ Do not rename or move `differed.txt` until you finished using Pygafi.
 
 Finally, make sure the modified file system is still connected to the device and click on the `Generate` button corresponding to your Operating system.
 
-_(If you see any errors at this step, please report it in the issues tab)_!
+_(If you see any errors at this step, please report it in the [issues tab](https://github.com/LariVille/pygafi/issues))_
 
 A folder called `GENERATED` will contain all the data extracted from the modified file system.
