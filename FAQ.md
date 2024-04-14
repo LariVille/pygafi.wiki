@@ -8,7 +8,7 @@ A: Pygafi is a Python tool used to compare two Super Mario Galaxy (2) file syste
 
 ***
 
-_Q: When i'm generating an output file I get an error saying that a file is empty and it was ignored, should I be concerned?_
+_Q: When i'm generating an output file I get an [error saying that a file is empty and it was ignored](https://github.com/LariVille/pygafi/assets/97411636/5defef92-53a3-4d56-8cbc-c8a079583486), should I be concerned?_
 
 A: No, it's totally normal, some files in the original Super Mario Galaxy (2) File System are empty, it won't modify the result.
 
@@ -22,20 +22,20 @@ A: You need to set the `.sh` files as an executable by entering chmod +x [name o
 
 _Q: How did you made the GUI?_
 
-A: I used a Figma Design File with Tkinter GUI Designer.
+A: I used a [Figma](https://www.figma.com/) Design File with [Tkinter GUI Designer](https://github.com/ParthJadhav/Tkinter-Designer).
 
 ***
 
 _Q: How did you compile the GUI to an executable file?_
 
-A: PyInstaller.
+A: [PyInstaller](https://pyinstaller.org/).
 
 ***
 
-_Q: When will you fix the known bugs?_
+_Q: When will you fix the [known bugs](https://github.com/LariVille/pygafi/wiki/Known-Bugs)?_
 
 A: I'll do it when I will have some free time and motivation.
 
 ***
 
-If you have any more questions you can go to the issues tab with the `QUESTION` tag.
+If you have any more questions you can go to the [issues tab](https://github.com/LariVille/pygafi/issues) with the `QUESTION` tag.
