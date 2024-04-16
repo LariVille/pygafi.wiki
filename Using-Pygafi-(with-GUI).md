@@ -86,3 +86,5 @@ Finally, make sure the modified file system is still connected to the device and
 _(If you see any errors at this step, please report it in the [issues tab](https://github.com/LariVille/pygafi/issues))_
 
 A folder called `GENERATED` will contain all the data extracted from the modified file system.
+
+***
