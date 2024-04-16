@@ -20,9 +20,24 @@ A: You need to set the `.sh` files as an executable by entering chmod +x [name o
 
 ***
 
+_Q: Why is the output file so large?_
+
+A: It depends on the path length:
+
+![image_2024-04-16_150310411](https://github.com/LariVille/pygafi/assets/97411636/7673ec9a-6977-4ec9-a3c3-15f0ec8ab167)
+
+
+***
+
 _Q: How did you made the GUI?_
 
 A: I used a [Figma](https://www.figma.com/) Design File with [Tkinter GUI Designer](https://github.com/ParthJadhav/Tkinter-Designer).
+
+***
+
+_Q: What does .ogfs and .mgfs mean?_
+
+A: **O**riginal **G**alaxy **F**ile **S**ystem and **M**odified **G**alaxy **F**ile **S**ystem
 
 ***
 
