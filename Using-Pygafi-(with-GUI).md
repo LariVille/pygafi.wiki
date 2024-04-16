@@ -30,17 +30,15 @@ The operation could take a while.
 > [!IMPORTANT]
 > If you see `"An empty file was found: {file}. Ignored the file."` don't panic. Some files in the original Super Mario Galaxy (2) File System are empty, it won't modify the result.
 
-At the end, it should generate a file called `output1.txt` containing the hash of each file (SHA-256) with a path linked to it.
+At the end, it should generate a file called `output.ogfs` containing the hash of each file (SHA-256) with a path linked to it.
 
-(Do not rename the output files)
-
-The operation is complete! (for file organisation, you can move `output1.txt` into a known folder.)
+The operation is complete! (for file organisation, you can move `output.ogfs` into a known folder.)
 
 ***
 
 ### Get the modified output
 
-After obtaining `output1.txt`, it's time to generate another output file.
+After obtaining `output.ogfs`, it's time to generate another output file.
 You'll need the modified file system from your Super Mario Galaxy (2) Rom-Hack.
 
 Copy `diff_galaxy_modded.bat/.sh` into `\DATA\files\` and run it. **(It needs be the modified file system)**
@@ -52,11 +50,9 @@ The operation could take a while.
 > [!IMPORTANT]
 > If you see `"An empty file was found: {file}. Ignored the file."` don't panic. Some files in the original Super Mario Galaxy (2) File System are empty, it won't modify the result.
 
-At the end, it should generate a file called `output2.txt` containing the hash of each file (SHA-256) with a path linked to it.
+At the end, it should generate a file called `output.mgfs` containing the hash of each file (SHA-256) with a path linked to it.
 
-(Do not rename the output files)
-
-The operation is complete, (for file organisation, you can move `output1.txt` into a known folder.)
+The operation is complete! (for file organisation, you can move `output.mgfs` into a known folder.)
 
 ***
 
@@ -67,13 +63,13 @@ Launch `Pygafi GUI`
 > [!NOTE]
 > If you are on Linux, you may run the previous `chmod +x` command to make it executable.
 
-Click on the first `browse` button and locate `output1.txt`.
+Click on the first `browse` button and locate `output.ogfs` (or choose output1.txt if you are using a legacy output file).
 
 The path of the file will appear next to it.
 > [!WARNING]
 > For now, you can't choose the output file by putting the path in the textbox, you need to locate it via the button.
 
-Click on the second `browse` button and locate `output2.txt`.
+Click on the second `browse` button and locate `output.mgfs` (or choose output2.txt if you are using a legacy output file)..
 
 Then click on `Differ`. _(If you see any errors at this step, please report it in the [issues tab](https://github.com/LariVille/pygafi/issues))_
 
