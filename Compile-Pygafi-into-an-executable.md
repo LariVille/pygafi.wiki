@@ -4,7 +4,7 @@
 
 > [!NOTE]
 > Pygafi is already compiled in [the releases](https://github.com/LariVille/pygafi/releases).
-> You might use this if you want to make modifications of this program.
+> You might use this page here if you want to make modifications of this program.
 
 ***
 
