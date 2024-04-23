@@ -25,6 +25,6 @@
 ***
 
 > [!TIP]
-> Current Version: 0.4
+> **_Current Version: v0.4-beta_**
 
 ***
