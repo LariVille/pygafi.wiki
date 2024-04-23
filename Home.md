@@ -9,8 +9,8 @@
 
 You have two ways of using this tool:
 
-* [Pygafi GUI (recommended)](https://github.com/LariVille/pygafi/wiki/Using-Pygafi-(with-GUI))
-* [Pygafi CLI (no GUI)](https://github.com/LariVille/pygafi/wiki/Using-Pygafi-(no-GUI))
+* [Pygafi GUI (recommended)](https://github.com/LariVille/pygafi/wiki/Using-Pygafi-GUI)
+* [Pygafi CLI (no GUI)](https://github.com/LariVille/pygafi/wiki/Using-Pygafi-CLI-(no-GUI))
 
 ***
 
