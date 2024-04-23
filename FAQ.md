@@ -8,6 +8,14 @@ A: Pygafi is a Python tool that helps you compare two file systems of the game S
 
 ***
 
+_Q: Does it work with other Wii games?_
+
+A: The tool was originally designed for the Super Mario Galaxy (2) file system. However, it may also be compatible with file systems of other games. While I can’t guarantee 100% functionality, I encourage you to test it yourself.
+
+TL;DR: Maybe, try it yourself and see.
+
+***
+
 _Q: When i'm generating an output file I get an [error saying that a file is empty and it was ignored](https://github.com/LariVille/pygafi/assets/97411636/5defef92-53a3-4d56-8cbc-c8a079583486), should I be concerned?_
 
 A: No, it's totally normal, some files in the original Super Mario Galaxy (2) File System are empty, it won't modify the result.
