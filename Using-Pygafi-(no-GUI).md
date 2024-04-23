@@ -28,7 +28,7 @@ The operation could take a while.
 
 At the end, it should generate a file called `output.ogfs` containing the hash of each file (SHA-256) with a path linked to it.
 
-The operation is complete! (for file organisation, you can move `output.ogfs` into a known folder.)
+The operation is complete! Move `output.ogfs` to pygafi root folder.
 
 ***
 
@@ -48,7 +48,7 @@ The operation could take a while.
 
 At the end, it should generate a file called `output.mgfs` containing the hash of each file (SHA-256) with a path linked to it.
 
-The operation is complete! (for file organisation, you can move `output.mgfs` into a known folder.)
+The operation is complete! Move `output.mgfs` to pygafi root folder.
 
 ***
 
