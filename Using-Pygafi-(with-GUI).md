@@ -1,4 +1,4 @@
-# **Using Pygafi (with GUI)**
+# **Using Pygafi GUI**
 
 <h3 align="center">
   <img src="https://github.com/LariVille/pygafi/assets/97411636/0cf01990-e320-4de0-98fc-5d677cdf0c50" alt="GUI Screenshot"/>
