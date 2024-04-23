@@ -11,7 +11,7 @@
 * [Download Pygafi](https://github.com/LariVille/pygafi/releases)
 * If you are on Linux you need realpath and sha256sum (mostly preinstalled on every Linux Distro)
 > [!NOTE]
-> As you want to use the GUI version, it is not necessary Python Installed on your machine.
+> The GUI version doesn’t require Python installed because it’s already compiled with Python libraries.
 
 ***
 
