@@ -1,3 +1,8 @@
+
+> [!TIP]
+> **_Current Version: v0.4-beta_**
+
+
 ***
 
 ## Available Pages:
@@ -21,8 +26,5 @@
 * [Compile Pygafi](https://github.com/LariVille/pygafi/wiki/Compile-Pygafi-into-an-executable)
 
 </details>
-
-> [!TIP]
-> **_Current Version: v0.4-beta_**
 
 ***
