@@ -27,7 +27,7 @@ It will clone all the elements of this repository into a folder.
 
 * GUI Elements are located in the [GUI folder](https://github.com/LariVille/pygafi/tree/main/gui), `gui.py` is the main program, it uses the content of the folder `assets`.
 * Output Generators are located inside the folders [Windows-Output-Generators](https://github.com/LariVille/pygafi/tree/main/Windows-Output-Generators) and [Windows-Output-Generators](https://github.com/LariVille/pygafi/tree/main/Windows-Output-Generators).
-* Non GUI elements are located in the root of the repository.
+* CLI elements are located in the root of the repository.
 
 ***
 
