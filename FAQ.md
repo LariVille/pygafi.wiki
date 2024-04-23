@@ -4,7 +4,7 @@
 
 _Q: What is Pygafi?_
 
-A: Pygafi is a Python tool used to compare two Super Mario Galaxy (2) file systems. It can extract modified data from a file system based on the original.
+A: Pygafi is a Python tool that helps you compare two file systems of the game Super Mario Galaxy (2) and lets you extract any changes made from the original files.
 
 ***
 
