@@ -1,7 +1,3 @@
-
-> [!TIP]
-> **_Current Version: v0.4-beta_**
-
 ## Available Pages:
 
 <details><summary>Usage Guide</summary>
@@ -24,3 +20,7 @@
 
 </details>
 
+***
+
+> [!TIP]
+> **_Current Version: v0.4-beta_**
