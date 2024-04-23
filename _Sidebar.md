@@ -23,6 +23,6 @@
 ***
 
 > [!TIP]
-> **_Current Version: v0.4-beta_**
+> **_Latest Version: v0.4-beta_**
 
 ***
