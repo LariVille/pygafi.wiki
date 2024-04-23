@@ -1,4 +1,4 @@
-# **Using Pygafi (no GUI)**
+# **Using Pygafi CLI (no GUI)**
 
 ***
 
